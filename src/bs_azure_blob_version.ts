@@ -2,4 +2,4 @@
 // Kept in sync by test/bs_azure_blob_version.spec.ts.
 
 /** The version of the `@rljson/bs-azure-blob` package. */
-export const bsAzureBlobVersion = '0.1.0';
+export const bsAzureBlobVersion = '0.1.1';
