@@ -1,0 +1,32 @@
+// @license
+// Copyright (c) rljson
+//
+// Use of this source code is governed by terms that can be
+// found in the LICENSE file in the root of this package.
+
+{
+  // The package name, as declared in pubspec.yaml / package.json.
+  "name": "@rljson/bs-azure-blob",
+
+  // 1-2 sentence summary about this repo.
+  "summary": "Azure Blob Storage Bs: each block once under blocks/, each blob as a JSON block list under blobs/; signs in with Microsoft Entra ID or a connection string.",
+
+  // 1-3 bullet points: the problem space.
+  "domain": [
+    "persistent blob/block store in an Azure Blob Storage container",
+    "Entra ID sign-in (DefaultAzureCredential, workload/managed identity client ID), Azurite connection string",
+    "write-once blocks and block lists (If-None-Match), listing from metadata"
+  ],
+
+  // The repos this one depends on and the repos depending on it.
+  // Keep the reason or the API behind each entry, not just the name.
+  "interfaces": {
+    // "<repo-a>": "why / API"
+    "uses": {
+      "bs": "Bs interface, writeBlocks, readBlocks, streamBlocks, verifyBlob, ContentId; test: conformance tests"
+    },
+
+    // "<repo-b>": "why / API"
+    "usedBy": {}
+  }
+}

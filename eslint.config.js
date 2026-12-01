@@ -9,7 +9,18 @@ import { defineConfig } from 'eslint/config';
 import tseslint from 'typescript-eslint';
 
 export default defineConfig(
-  { ignores: ['**/*.js', 'coverage/', 'dist/', 'node_modules/'] },
+  {
+    ignores: [
+      '**/*.js',
+      'coverage/',
+      'dist/',
+      'node_modules/',
+      // Copies of the shared tests of @rljson/bs; changed there, not here.
+      'test/bs-conformance.spec.ts',
+      'test/goldens/',
+      'test/setup/goldens.ts',
+    ],
+  },
   js.configs.recommended,
   tseslint.configs.recommended,
 );
