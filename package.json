@@ -1,6 +1,6 @@
 {
   "name": "@rljson/bs-azure-blob",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "description": "Content-addressed blob storage on Azure Blob Storage, signed in with Microsoft Entra ID",
   "homepage": "https://github.com/rljson/bs-azure-blob",
   "bugs": "https://github.com/rljson/bs-azure-blob/issues",
