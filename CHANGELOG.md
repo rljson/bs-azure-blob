@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- The test of the version file imports it with its extension, so `tsc`
+  accepts it.
+
+## 0.1.0
+
 - `BsAzureBlob`: the `Bs` interface of `@rljson/bs` on an Azure Blob
   Storage container. Blocks under `blocks/`, block lists under `blobs/`,
   each written only once.
