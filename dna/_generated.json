@@ -61,9 +61,9 @@
       "name": "dna-clean-code",
       "package": "@ggdna/dna-clean-code",
       "ecosystem": "node",
-      "resolvedVersion": "0.6.0",
+      "resolvedVersion": "0.6.2",
       "via": "dna-rljson",
-      "hash": "0x4b0a9c8a68fd4549"
+      "hash": "0xca1034aa583ac3fe"
     },
     {
       "name": "dna-github",
@@ -77,9 +77,9 @@
       "name": "dna-gg",
       "package": "@ggdna/dna-gg",
       "ecosystem": "node",
-      "resolvedVersion": "2.0.0",
+      "resolvedVersion": "2.2.0",
       "via": "dna-rljson",
-      "hash": "0x69460d3415cdf522"
+      "hash": "0x8c664a4f79d53ae8"
     },
     {
       "name": "dna-rljson",
@@ -110,7 +110,7 @@
   "instances": [
     {
       "path": ".claude/CLAUDE_dna_gg.md",
-      "hash": "0x4bb650f323b19657"
+      "hash": "0xd188445aa7a41937"
     },
     {
       "path": ".claude/CLAUDE_dna_rljson.md",
@@ -133,6 +133,10 @@
       "hash": "0x73f7b066afd0d319"
     },
     {
+      "path": ".claude/skills/gg-maintain/SKILL.md",
+      "hash": "0x829cde197034d0dd"
+    },
+    {
       "path": ".claude/skills/gg-publish/SKILL.md",
       "hash": "0x74f377eecaeed44f"
     },
@@ -142,7 +146,7 @@
     },
     {
       "path": ".claude/skills/gg-review-architecture/SKILL.md",
-      "hash": "0xf2a5279f75852e09"
+      "hash": "0x5d3b51611943fe38"
     },
     {
       "path": ".claude/skills/gg-review/SKILL.md",
@@ -154,7 +158,7 @@
     },
     {
       "path": ".claude/skills/gg/SKILL.md",
-      "hash": "0x99fd7df2f7156e96"
+      "hash": "0xffa2271d6c2931cb"
     },
     {
       "path": ".claude/skills/guide/SKILL.md",
@@ -218,7 +222,7 @@
     },
     {
       "path": "doc/de/guides/develop-guide.md",
-      "hash": "0x997415826ac923df"
+      "hash": "0x1f274751a16b8e29"
     },
     {
       "path": "doc/de/guides/develop-without-ai-guide.md",
@@ -322,7 +326,7 @@
     },
     {
       "path": "doc/de/guides/test-guide-typescript.md",
-      "hash": "0xca6ece16794e0ad7"
+      "hash": "0xed5255d1069caec7"
     },
     {
       "path": "doc/de/guides/test-guide.md",
@@ -366,7 +370,7 @@
     },
     {
       "path": "doc/en/guides/develop-guide.md",
-      "hash": "0xfe14c1e075e1d6cc"
+      "hash": "0x2606f915ac22a3ff"
     },
     {
       "path": "doc/en/guides/develop-without-ai-guide.md",
@@ -470,7 +474,7 @@
     },
     {
       "path": "doc/en/guides/test-guide-typescript.md",
-      "hash": "0x0d8e41f7da94603b"
+      "hash": "0x0aba0a56406c5739"
     },
     {
       "path": "doc/en/guides/test-guide.md",
@@ -518,7 +522,7 @@
     },
     {
       "path": "doc/fa/guides/develop-guide.md",
-      "hash": "0x3e1a23f111642a36"
+      "hash": "0x1e53ab3a2c43acbe"
     },
     {
       "path": "doc/fa/guides/develop-without-ai-guide.md",
@@ -622,7 +626,7 @@
     },
     {
       "path": "doc/fa/guides/test-guide-typescript.md",
-      "hash": "0xc5af048dcbd6a682"
+      "hash": "0x39d817e5e7568598"
     },
     {
       "path": "doc/fa/guides/test-guide.md",

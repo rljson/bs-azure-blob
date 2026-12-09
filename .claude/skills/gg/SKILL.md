@@ -18,6 +18,11 @@ below, in this order — it is the order of a ticket's life.
   the user
 - `/gg-cleanup` — removes what the published ticket left behind
 
+Outside a ticket:
+
+- `/gg-maintain` — runs `gg do maintain` for the ocean and takes care of
+  the pull requests that need a manual merge
+
 A repo may carry more `gg-` skills than these. Look at
 `.claude/skills/gg-*` and add what you find there, with the `description`
 of its `SKILL.md` as the text.
