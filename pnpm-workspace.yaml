@@ -3,3 +3,6 @@ allowBuilds:
 
 minimumReleaseAgeExclude:
   - '@rljson/*'
+overrides:
+  "@rljson\/bs": link:./.gg/ts_links/@rljson/bs
+  "@rljson\/rljson": link:./.gg/ts_links/@rljson/rljson
