@@ -77,9 +77,9 @@
       "name": "dna-gg",
       "package": "@ggdna/dna-gg",
       "ecosystem": "node",
-      "resolvedVersion": "2.4.0",
+      "resolvedVersion": "2.4.2",
       "via": "dna-rljson",
-      "hash": "0xc740a1dd4503b25b"
+      "hash": "0x054b77e42046a2bb"
     },
     {
       "name": "dna-rljson",
@@ -138,11 +138,11 @@
     },
     {
       "path": ".claude/skills/gg-publish/SKILL.md",
-      "hash": "0x74f377eecaeed44f"
+      "hash": "0xf6b2928d0932570e"
     },
     {
       "path": ".claude/skills/gg-push/SKILL.md",
-      "hash": "0xe9bf8d2d00371cf3"
+      "hash": "0xb1f45bf0193a142c"
     },
     {
       "path": ".claude/skills/gg-review-architecture/SKILL.md",
@@ -238,7 +238,7 @@
     },
     {
       "path": "doc/de/guides/for-ai/ai-dev-guide.md",
-      "hash": "0x4876cd0ba053bcdf"
+      "hash": "0xcce16b6f4046b355"
     },
     {
       "path": "doc/de/guides/for-ai/ai-review-guide.md",
@@ -386,7 +386,7 @@
     },
     {
       "path": "doc/en/guides/for-ai/ai-dev-guide.md",
-      "hash": "0x94f9c11d79d455c2"
+      "hash": "0x277d7aa7680da9c6"
     },
     {
       "path": "doc/en/guides/for-ai/ai-review-guide.md",
@@ -538,7 +538,7 @@
     },
     {
       "path": "doc/fa/guides/for-ai/ai-dev-guide.md",
-      "hash": "0xf3022a15a43ab42a"
+      "hash": "0xd85863cb6861ab6a"
     },
     {
       "path": "doc/fa/guides/for-ai/ai-review-guide.md",

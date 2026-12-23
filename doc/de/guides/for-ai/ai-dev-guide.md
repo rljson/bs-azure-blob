@@ -361,6 +361,15 @@ Braucht das Ticket sofort eine neuere Version einer Abhängigkeit? Deren
 Constraint als Teil der Änderung anheben oder `gg do push --upgrade`
 ausführen.
 
+## Nach dem Push <a id="after-the-push"></a>
+
+Gleich nach einem erfolgreichen `gg do push`: Hat das Ticket ein
+Projektmanagement-Repo, dem folgen, was dessen
+`doc/en/guides/pm-repo-guide.md` dazu sagt, was zu tun ist, sobald ein
+Ticket gepusht ist. Hat das Repo keinen solchen Leitfaden oder sagt er
+nichts dazu, nichts tun. Hat das Dateien geändert, committen und erneut
+pushen.
+
 ## Review
 
 Zuerst den Diff jedes Repos des Tickets gegen seinen Scope prüfen (siehe
@@ -432,3 +441,11 @@ Ein Publish löst die Abhängigkeiten auf (`dart pub get`, `<pm> install`) und
 analysiert; er aktualisiert nichts und führt die Tests nicht erneut aus –
 sie sind beim Commit bestanden. Nur die Constraints auf Repos, die dasselbe
 Ticket veröffentlicht, ändern sich.
+
+## Das Ticket im Projektmanagement-Repo abschließen <a id="finish-the-ticket-in-the-project-management-repo"></a>
+
+Sobald der Nutzer meldet, dass der Publish durch ist: Hat das Ticket ein
+Projektmanagement-Repo, dem folgen, was dessen
+`doc/en/guides/pm-repo-guide.md` zum Abschließen eines Tickets nach dem
+Veröffentlichen sagt. Hat das Repo keinen solchen Leitfaden oder sagt er
+nichts dazu, nichts tun.
